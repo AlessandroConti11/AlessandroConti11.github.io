@@ -3,6 +3,12 @@
   // Site folder, worked out from the address of this script.
   var base = new URL('../', document.currentScript.src);
 
+  // Favicon
+  var icon = document.createElement('link');
+  icon.rel = 'icon';
+  icon.href = new URL('assets/img/logo.png', base).href;
+  document.head.appendChild(icon);
+
   function both(en, it) {
     return '<span class="en">' + en + '</span><span class="it" lang="it">' + (it || en) + '</span>';
   }
@@ -24,6 +30,16 @@
     '<button type="button" id="lang"><span class="en">IT</span><span class="it">EN</span></button>' +
     '<button type="button" id="theme">' + ICONS.moon + ICONS.sun + '</button>' +
     '</div></div><div class="stripes" aria-hidden="true"></div>';
+  // header.innerHTML =
+  //   '<div class="wrap bar">' +
+  //   '<a class="brand" href="' + new URL('index.html', base).href + '">' +
+  //   '<img src="' + icon.href + '" alt="" width="28" height="28" style="vertical-align:middle;margin-right:8px">' +
+  //   SITE_NAME + '</a>' +
+  //   '<nav>' + links + '</nav>' +
+  //   '<div class="tools">' +
+  //   '<button type="button" id="lang"><span class="en">IT</span><span class="it">EN</span></button>' +
+  //   '<button type="button" id="theme">' + ICONS.moon + ICONS.sun + '</button>' +
+  //   '</div></div><div class="stripes" aria-hidden="true"></div>';
   document.body.prepend(header);
 
   // Contact icons, listed in contacts.js.
