@@ -86,7 +86,7 @@ const CV = {
     {
       year: "2020",
       title: { en: "Scientific high school diploma, Applied Sciences", it: "Diploma di Liceo Scientifico opzione Scienze Applicate" },
-      place: { en: "I.I.S. James Clark Maxwell, Milan, Italy", it: "I.I.S. James Clark Maxwell, Milano, Italia" },
+      place: { en: "I.I.S. James Clerk Maxwell, Milan, Italy", it: "I.I.S. James Clerk Maxwell, Milano, Italia" },
     },
   ],
 
